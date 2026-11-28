@@ -13,7 +13,7 @@ export const site = {
     linkedin: "https://www.linkedin.com/in/phemelomokwena/",
     // Put your CV in public/cv.pdf, then set this to "/cv.pdf".
     // While it is empty, the Download CV buttons are hidden.
-    cv: "",
+    cv: "/cv.pdf",
   },
 };
 
