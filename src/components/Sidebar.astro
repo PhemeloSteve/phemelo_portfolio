@@ -19,9 +19,9 @@ import { site, nav } from "../data/site";
 
   <div class="side-foot">
     {site.links.cv && (
-      <a class="item" href={site.links.cv} download aria-label="Download CV" title="Download CV">
-        <Icon name="download" />
-        <span class="lbl">Download CV</span>
+      <a class="item" href={site.links.cv} target="_blank" rel="noopener" aria-label="View CV (opens in a new tab)" title="View CV">
+        <Icon name="file" />
+        <span class="lbl">View CV</span>
       </a>
     )}
     <button class="item toggle" type="button" data-nav-toggle aria-expanded="true" aria-label="Collapse menu" title="Collapse or expand the menu">
